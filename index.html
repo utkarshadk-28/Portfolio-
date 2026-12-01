@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Utkarsha Umesh Doke — Computer Engineering student, aspiring Software Engineer, and builder of practical digital experiences.">
+<meta name="theme-color" content="#09090f">
+<title>Utkarsha Doke — Software Engineer in the Making</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090f;--panel:#11111b;--panel2:#171725;--text:#f4f1ff;--muted:#aaa6bc;--pink:#ff75c8;--violet:#a88bff;--cyan:#7ce7e1;--line:rgba(255,255,255,.1);--shadow:0 20px 70px rgba(0,0,0,.32)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 15% 5%,rgba(168,139,255,.17),transparent 36%),radial-gradient(ellipse at 85% 25%,rgba(255,117,200,.12),transparent 34%),radial-gradient(ellipse at 55% 95%,rgba(124,231,225,.08),transparent 32%)}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.mono{font-family:"DM Mono",monospace}.topbar{position:sticky;top:0;z-index:20;background:rgba(9,9,15,.76);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.18rem}.brand span{color:var(--pink)}.navlinks{display:flex;gap:26px;align-items:center;color:var(--muted);font-size:.86rem}.navlinks a:hover{color:var(--text)}.nav-cta{border:1px solid rgba(255,117,200,.5);padding:9px 15px;border-radius:999px;color:var(--pink)!important}.menu{display:none;background:none;color:var(--text);border:0;font-size:1.5rem}
+.hero{min-height:calc(100svh - 74px);display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:48px;padding-top:72px;padding-bottom:85px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}h1{font-size:clamp(3.4rem,7.5vw,6.5rem);line-height:.98;letter-spacing:-.085em;margin:25px 0 22px;font-weight:800}h1 .gradient{background:linear-gradient(100deg,var(--pink),var(--violet) 55%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.05rem;max-width:620px}.hero p strong{color:var(--text);font-weight:700}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:12px;font-weight:800;font-size:.88rem;transition:.2s transform,.2s box-shadow}.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(110deg,var(--pink),var(--violet));color:#160e20;box-shadow:0 10px 30px rgba(255,117,200,.18)}.secondary{border:1px solid var(--line);background:rgba(255,255,255,.035)}.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:35px;color:var(--muted);font-size:.78rem}.hero-meta span{display:flex;align-items:center;gap:7px}.hero-meta b{color:var(--text);font-weight:600}
+.visual{position:relative;min-height:440px;display:grid;place-items:center}.orb{width:min(350px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.22),transparent 19%),radial-gradient(circle at 35% 30%,#f5a6db 0%,#a78aff 34%,#38306d 66%,#11111b 75%);box-shadow:inset -25px -25px 60px rgba(0,0,0,.45),0 0 100px rgba(168,139,255,.2);animation:float 7s ease-in-out infinite;position:relative}.orb:after{content:"";position:absolute;inset:-18px;border:1px solid rgba(255,255,255,.18);border-radius:50%;transform:rotateX(65deg) rotateZ(-25deg)}.float-card{position:absolute;background:rgba(20,19,33,.82);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:15px;padding:13px 16px;box-shadow:var(--shadow);font-size:.78rem}.float-card small{display:block;color:var(--muted);font-size:.65rem;margin-bottom:3px}.fc1{top:12%;left:0}.fc2{right:-2%;top:34%}.fc3{bottom:12%;left:10%}.code-mark{position:absolute;font-size:3rem;font-weight:800;letter-spacing:-.1em;color:rgba(255,255,255,.85);text-shadow:0 8px 30px rgba(0,0,0,.3)}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-18px) rotate(4deg)}}
+section{padding:92px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:34px}.kicker{color:var(--pink);font: .75rem "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.07em;line-height:1.05;margin:10px 0 0}.section-head p{color:var(--muted);max-width:400px;margin:0;font-size:.9rem}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.panel{background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}.about-copy p{color:var(--muted);margin:0 0 16px}.about-copy p:last-child{margin:0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:19px}.stat strong{display:block;font-size:1.65rem;letter-spacing:-.06em}.stat span{font-size:.75rem;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.chip{border:1px solid var(--line);background:rgba(255,255,255,.04);padding:9px 13px;border-radius:999px;font-size:.82rem;color:#ded9ef}.chip.hot{border-color:rgba(255,117,200,.4);color:#ffb4e2;background:rgba(255,117,200,.07)}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{position:relative;overflow:hidden;min-height:310px;display:flex;flex-direction:column}.project:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;filter:blur(60px);opacity:.22;right:-80px;top:-70px;background:var(--glow,var(--pink))}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}.project-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:rgba(255,255,255,.07);font-size:1.4rem}.project-no{font: .7rem "DM Mono";color:var(--muted)}.project h3{font-size:1.2rem;letter-spacing:-.04em;margin:0 0 10px}.project p{color:var(--muted);font-size:.85rem;margin:0 0 20px}.project .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}.mini-chip{font: .66rem "DM Mono";color:#c8c1d9;background:rgba(255,255,255,.06);padding:6px 8px;border-radius:7px}.project-note{font-size:.72rem;color:var(--muted);margin-top:16px}
+.experience{display:grid;grid-template-columns:180px 1fr;gap:24px}.timeline-label{font: .75rem "DM Mono";color:var(--cyan);padding-top:5px}.experience h3{margin:0 0 5px;font-size:1.15rem}.experience .sub{color:var(--muted);font-size:.83rem;margin-bottom:14px}.experience p{color:var(--muted);font-size:.9rem;margin:0}
+.edu{display:flex;justify-content:space-between;gap:24px;align-items:center}.edu h3{margin:0 0 7px;font-size:1.15rem}.edu p{color:var(--muted);margin:0;font-size:.88rem}.edu-year{white-space:nowrap;text-align:right;color:var(--cyan);font: .8rem "DM Mono"}
+.contact-panel{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;background:linear-gradient(120deg,rgba(255,117,200,.12),rgba(168,139,255,.12),rgba(124,231,225,.08));border:1px solid rgba(255,255,255,.13);border-radius:25px;padding:38px}.contact-panel h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.07em;margin:8px 0}.contact-panel p{color:var(--muted);margin:0}.contact-links{display:flex;flex-direction:column;gap:10px}.contact-links a{font-size:.85rem;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:rgba(9,9,15,.3)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.75rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:5px;padding-top:65px}.visual{min-height:350px}.orb{width:270px}.fc1{left:4%}.fc2{right:2%}.about-grid{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.contact-panel{grid-template-columns:1fr}.contact-links{flex-direction:row;flex-wrap:wrap}}
+@media(max-width:560px){.wrap{width:min(100% - 32px,1120px)}.nav{height:66px}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#11111b;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:auto;padding-top:65px;padding-bottom:45px}h1{font-size:clamp(3.4rem,17vw,5rem)}.hero p{font-size:.96rem}.visual{min-height:310px}.orb{width:235px}.float-card{font-size:.7rem;padding:10px 12px}.fc1{top:8%}.fc2{top:35%;right:0}.fc3{bottom:5%;left:3%}section{padding:68px 0}.project-grid{grid-template-columns:1fr}.project{min-height:260px}.experience{grid-template-columns:1fr;gap:7px}.edu{align-items:flex-start;flex-direction:column}.edu-year{text-align:left}.contact-panel{padding:26px}.contact-links{flex-direction:column}.stats{gap:9px}.stat{padding:15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#home">utkarsha<span>.</span></a>
+<nav class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact" class="nav-cta">Let's connect ↗</a></nav>
+<button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+<div>
+<div class="eyebrow"><i class="dot"></i> OPEN TO SOFTWARE ENGINEERING OPPORTUNITIES</div>
+<h1>Hey, I'm<br><span class="gradient">Utkarsha.</span></h1>
+<p>Computer Engineering student. Curious problem-solver. Future software engineer. I enjoy turning ideas into <strong>useful, thoughtful digital experiences</strong> — and I'm just getting started.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↘</span></a><a class="btn secondary" href="mailto:utkarshadk28@gmail.com">Say hello ↗</a></div>
+<div class="hero-meta"><span>📍 <b>Pimpri, Maharashtra</b></span><span>🎓 <b>BE Computer Engineering · 2028</b></span></div>
+</div>
+<div class="visual" aria-label="Abstract 3D gradient orb illustration">
+<div class="orb"></div><div class="code-mark">&lt;/&gt;</div>
+<div class="float-card fc1"><small>Currently learning</small><b>Build · Break · Learn</b></div>
+<div class="float-card fc2"><small>My mindset</small><b>Curiosity > comfort</b></div>
+<div class="float-card fc3"><small>Focus areas</small><b>Software · Web · Python</b></div>
+</div>
+</section>
+
+<section id="about"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">01 / A little about me</div><h2>Curious by nature.<br>Builder by choice.</h2></div><p>I like understanding how things work, solving problems, and learning by making things.</p></div>
+<div class="about-grid reveal">
+<div class="panel about-copy"><p>I'm <strong>Utkarsha Umesh Doke</strong>, a third-year BE Computer Engineering student at Dr. D. Y. Patil College of Engineering and Innovation.</p><p>My journey so far has included building small web experiences, exploring Python-based problem solving, and creating a medicine reminder prototype. Each project has taught me to think more clearly, learn independently, and keep improving.</p><p>I'm currently looking for opportunities where I can contribute, learn from great engineers, and grow into a strong software developer.</p></div>
+<div class="stats"><div class="stat"><strong>7.89</strong><span>Current CGPA</span></div><div class="stat"><strong>2028</strong><span>Expected graduation</span></div><div class="stat"><strong>03+</strong><span>Projects built</span></div><div class="stat"><strong>∞</strong><span>Things to learn</span></div></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">02 / My toolkit</div><h2>Tools I work with.</h2></div><p>A growing toolkit — with a focus on strengthening fundamentals through practice.</p></div>
+<div class="panel reveal"><div class="skills">
+<span class="chip hot">Python</span><span class="chip hot">Java</span><span class="chip">C</span><span class="chip">C++</span><span class="chip hot">HTML</span><span class="chip hot">CSS</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">DBMS</span>
+</div><p class="project-note">I keep learning by building. Skill levels are intentionally not overstated.</p></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">03 / Selected projects</div><h2>Small builds. Real learning.</h2></div><p>A few projects that reflect my curiosity and hands-on learning so far.</p></div>
+<div class="project-grid">
+<article class="panel project reveal" style="--glow:#ff75c8"><div class="project-top"><div class="project-icon">⏰</div><span class="project-no">PROJECT 01</span></div><h3>Smart Medicine Reminder</h3><p>A reminder prototype designed to help users keep track of medicines by setting a medicine name and time, then receiving a notification when it's due.</p><div class="chips"><span class="mini-chip">Prototype</span><span class="mini-chip">Reminder logic</span><span class="mini-chip">UI / UX</span></div><div class="project-note">Built as an academic project</div></article>
+<article class="panel project reveal" style="--glow:#7ce7e1"><div class="project-top"><div class="project-icon">🎬</div><span class="project-no">PROJECT 02</span></div><h3>Rule-Based Movie Recommendation System</h3><p>A simple recommendation project that uses predefined rules to suggest movies, exploring how user choices can map to relevant results.</p><div class="chips"><span class="mini-chip">Python</span><span class="mini-chip">HTML</span><span class="mini-chip">Rule-based logic</span></div><div class="project-note">Learning project · Not presented as an AI/ML model</div></article>
+<article class="panel project reveal" style="--glow:#a88bff"><div class="project-top"><div class="project-icon">✦</div><span class="project-no">PROJECT 03</span></div><h3>Responsive Landing Page</h3><p>A responsive web page created to practise page structure, styling, layout, and adapting a design across screen sizes.</p><div class="chips"><span class="mini-chip">HTML</span><span class="mini-chip">CSS</span><span class="mini-chip">Responsive design</span></div><div class="project-note">MainCrafts internship task</div></article>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">04 / Experience & education</div><h2>Where I'm growing.</h2></div></div>
+<div class="panel reveal">
+<div class="experience"><div class="timeline-label">INTERNSHIP</div><div><h3>Web Development Intern · MainCrafts</h3><div class="sub">Practical web development experience</div><p>Worked on assigned web-development tasks, including building a responsive landing page and applying HTML/CSS fundamentals.</p></div></div>
+<div style="height:1px;background:var(--line);margin:25px 0"></div>
+<div class="edu"><div><h3>BE · Computer Engineering</h3><p>Dr. D. Y. Patil College of Engineering and Innovation</p><p>Pimpri, Maharashtra, India · CGPA: 7.89</p></div><div class="edu-year">2025 — 2028<br><span style="color:var(--muted)">Expected</span></div></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact-panel reveal"><div><div class="kicker">05 / Your next teammate?</div><h2>Let's build something<br><span class="gradient">meaningful.</span></h2><p>I'm open to software engineering internships, collaborations, and opportunities to learn by doing.</p></div><div class="contact-links"><a href="mailto:utkarshadk28@gmail.com">✉ utkarshadk28@gmail.com</a><a href="tel:+919307014891">☎ +91 93070 14891</a><a href="https://www.linkedin.com/in/utkarsha-doke-ab10a734/" target="_blank" rel="noreferrer">↗ LinkedIn</a><a href="https://github.com/utkarshadk-28" target="_blank" rel="noreferrer">⌘ GitHub</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Utkarsha Umesh Doke</span><span>Designed with curiosity & a little ✨</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+const menu=document.getElementById('menu'), nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
