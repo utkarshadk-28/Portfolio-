@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Utkarsha Doke — Computer Engineering Student and Developer</title>
+<desc id="desc">A midnight navy and lavender gradient banner with abstract orbit lines and developer identity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10172f"/><stop offset=".55" stop-color="#252b54"/><stop offset="1" stop-color="#514477"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b8b7ff"/><stop offset="1" stop-color="#e7c9ff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#a8a4ff" stop-opacity=".28"/><stop offset="1" stop-color="#a8a4ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+<circle cx="1000" cy="95" r="250" fill="url(#glow)"/>
+<g fill="none" stroke="#c7c4ff" stroke-opacity=".24">
+  <circle cx="1000" cy="160" r="94"/><circle cx="1000" cy="160" r="142"/><circle cx="1000" cy="160" r="190"/>
+  <path d="M810 160h380M1000 -30v380M865 25l270 270M865 295 1135 25"/>
+</g>
+<circle cx="1092" cy="88" r="7" fill="#e7c9ff"/><circle cx="913" cy="247" r="5" fill="#b8b7ff"/><circle cx="1055" cy="285" r="4" fill="#fff"/>
+<text x="78" y="112" fill="#c9c7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="4">COMPUTER ENGINEERING • BUILDER • LIFELONG LEARNER</text>
+<text x="74" y="190" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="700">Utkarsha Doke</text>
+<rect x="78" y="220" width="76" height="4" rx="2" fill="url(#accent)"/>
+<text x="78" y="263" fill="#e1e2f7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Building thoughtful software, one project at a time.</text>
+</svg>
